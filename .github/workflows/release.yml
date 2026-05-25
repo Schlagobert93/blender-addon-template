@@ -1,0 +1,39 @@
+name: Package and Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set addon name
+        id: vars
+        run: |
+          ADDON=$(basename "${{ github.repository }}" | sed 's/-addon$//')
+          echo "addon_name=$ADDON" >> "$GITHUB_OUTPUT"
+          echo "zip_name=${ADDON}_${{ github.ref_name }}.zip" >> "$GITHUB_OUTPUT"
+
+      - name: Package zip
+        run: |
+          mkdir -p dist
+          zip -r "dist/${{ steps.vars.outputs.zip_name }}" . \
+            --exclude "*.git*" \
+            --exclude "dist/*" \
+            --exclude ".github/*" \
+            --exclude "*.md" \
+            --exclude "LICENSE"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true
