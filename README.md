@@ -27,12 +27,14 @@ _TODO: short usage instructions or link to docs._
 
 ## Support Development
 
-If this add-on saves you time, consider supporting its development:
+This add-on is free, forever. If it saves you time, a small contribution helps keep it maintained and updated:
 
-<!-- DONATION_LINKS_PLACEHOLDER -->
-<!-- Replace with actual donation URLs once confirmed with DevRel (see SCH-4) -->
-- [Support on Ko-fi](https://ko-fi.com/PLACEHOLDER)
-- [GitHub Sponsors](https://github.com/sponsors/schlaogs)
+| Platform | Link | Best for |
+|---|---|---|
+| Ko-fi | [ko-fi.com/schlaogs](https://ko-fi.com/schlaogs) | One-time tip or monthly |
+| GitHub Sponsors | [github.com/sponsors/Schlagobert93](https://github.com/sponsors/Schlagobert93) | Recurring support + sponsor badge |
+
+Every contribution directly funds new features and bug fixes — thank you.
 
 ## Release Flow
 
