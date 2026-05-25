@@ -4,6 +4,7 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/schlaogs/ADDON_NAME)](https://github.com/schlaogs/ADDON_NAME/releases/latest)
 [![License: GPL v2](https://img.shields.io/badge/License-GPL_v2-blue.svg)](LICENSE)
+[![Support development](https://img.shields.io/badge/Support-development-ff7700?style=flat&logo=githubsponsors)](https://schlagobert93.github.io)
 
 ## Features
 
@@ -27,12 +28,9 @@ _TODO: short usage instructions or link to docs._
 
 ## Support Development
 
-This add-on is free, forever. If it saves you time, a small contribution helps keep it maintained and updated:
+This add-on is free, forever. If it saves you time, consider supporting development:
 
-| Platform | Link | Best for |
-|---|---|---|
-| Ko-fi | [ko-fi.com/schlaogs](https://ko-fi.com/schlaogs) | One-time tip or monthly |
-| GitHub Sponsors | [github.com/sponsors/Schlagobert93](https://github.com/sponsors/Schlagobert93) | Recurring support + sponsor badge |
+**[→ schlagobert93.github.io](https://schlagobert93.github.io)** — all donation platforms (Ko-fi, GitHub Sponsors, Open Collective) in one place.
 
 Every contribution directly funds new features and bug fixes — thank you.
 
